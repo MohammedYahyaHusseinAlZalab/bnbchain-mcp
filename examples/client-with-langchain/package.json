@@ -15,7 +15,7 @@
     "@langchain/langgraph": "^0.2.67",
     "@langchain/mcp-adapters": "^0.4.2",
     "@langchain/openai": "^0.5.7",
-    "@modelcontextprotocol/sdk": "^1.10.2",
+    "@modelcontextprotocol/sdk": "^1.28.0",
     "dotenv": "^16.5.0"
   },
   "devDependencies": {
